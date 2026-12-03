@@ -58,7 +58,7 @@ defmodule ExRss.Mixfile do
       {:jason, "~> 1.0"},
       {:httpoison, "~> 3.0"},
       {:timex, "~> 4.0"},
-      {:bcrypt_elixir, "~> 3.0"},
+      {:bcrypt_elixir, "~> 4.0"},
       {:mix_test_watch, "~> 1.0", only: :dev, runtime: false},
       {:mox, "~> 1.1", only: [:dev, :test]},
       {:heroicons,
