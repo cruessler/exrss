@@ -21,8 +21,7 @@ updates:
     directory: '/assets'
 
     schedule:
-      interval: weekly
-      day: saturday
+      interval: monthly
 
     assignees:
       - "cruessler"
@@ -46,8 +45,7 @@ updates:
     directory: '/'
 
     schedule:
-      interval: weekly
-      day: saturday
+      interval: monthly
 
     assignees:
       - "cruessler"
